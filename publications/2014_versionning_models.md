@@ -1,5 +1,5 @@
 # A Novel Approach to Versioning and Merging Model and Code Uniformly
-##  Modelsward - 2014
+## Modelsward - 2014
 
 ## Abstract
 

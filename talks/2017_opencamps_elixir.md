@@ -1,4 +1,4 @@
-# Elixir's Greatest Hits: An brief, but rich, anthology of the some of Elixir's awesomeness
+# Elixir's Greatest Hits: A brief, but rich, anthology of some of Elixir's awesomeness
 ## Open Camps NY - 2017
 
 ## Pitch

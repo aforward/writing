@@ -1,5 +1,5 @@
 # Specifying Trace Directives for UML Attributes and State Machines
-##  Modelsward - 2014
+## Modelsward - 2014
 
 ## Abstract
 

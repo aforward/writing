@@ -1,5 +1,5 @@
 # Enhanced code generation from UML composite state machines
-## MODELSWARD - 2014
+## Modelsward - 2014
 
 ## Abstract
 

@@ -1,5 +1,5 @@
 # A Decade of Software Design and Modeling: A Survey to Uncover Trends of the Practice
-##  Model Driven Engineering - 2018
+## Model Driven Engineering - 2018
 
 ## Abstract
 

@@ -1,4 +1,4 @@
-# Model‐driven rapid prototyping with Umple
+# Model-driven rapid prototyping with Umple
 ## Software: Practice and Experience - 2012
 
 ## Abstract

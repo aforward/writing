@@ -1,5 +1,5 @@
 # How Software Engineers Use Documentation: The State of the Practice
-##  IEEE Software - 2003
+## IEEE Software - 2003
 
 ## Abstract
 
