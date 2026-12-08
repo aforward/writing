@@ -1,5 +1,5 @@
 # Umplification: Refactoring to incrementally add abstraction to a program
-## Working Conference on Reverse Engineerin - 2010
+## Working Conference on Reverse Engineering - 2010
 
 ## Abstract
 
