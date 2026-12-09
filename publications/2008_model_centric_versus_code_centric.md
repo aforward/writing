@@ -1,5 +1,5 @@
 # Problems and opportunities for model-centric versus code-centric software development: a survey of software professionals
-## ICSE - 2008
+## MiSE workshop at ICSE - 2008
 
 ## Type
 

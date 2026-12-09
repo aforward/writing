@@ -1,5 +1,5 @@
 # Umple: Model-driven development for open source and education
-## Science of Computer Programming (Journal) - 2021
+## Science of Computer Programming - 2021
 
 ## Type
 

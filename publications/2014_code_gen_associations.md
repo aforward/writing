@@ -1,5 +1,5 @@
 # Improving code generation for associations: enforcing multiplicity constraints and ensuring referential integrity
-## Software Engineering Research, Management and Applications - 2014
+## SERA - 2013
 
 ## Type
 

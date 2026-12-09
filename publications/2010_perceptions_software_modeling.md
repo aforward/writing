@@ -1,5 +1,5 @@
 # Perceptions of software modeling: a survey of software practitioners
-## MDD - 2010
+## C2M:EEMDD workshop - 2010
 
 ## Type
 

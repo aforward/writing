@@ -1,5 +1,5 @@
 # UmpleRun: a Dynamic Analysis Tool for Textually Modeled State Machines using Umple.
-## EXE@ MoDELS - 2015
+## EXE workshop at MODELS - 2015
 
 ## Type
 
