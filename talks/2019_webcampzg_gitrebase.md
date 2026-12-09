@@ -19,5 +19,5 @@ https://anunknown.dev/articles/git-rebase-webcampzg
 
 ## Urls
 
-[Video](https://www.youtube.com/watch?v=KvvkWiECvjY)
+[Video](https://www.youtube.com/watch?v=V53cpDt2dr0)
 [Blog](https://anunknown.dev/articles/git-rebase-webcampzg)

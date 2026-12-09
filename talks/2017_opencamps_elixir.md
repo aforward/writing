@@ -42,7 +42,5 @@ https://anunknown.dev/articles/oh-the-apis-opencamps-2017
 
 ## Urls
 
-[Video](https://www.youtube.com/watch?v=KvvkWiECvjY)
-[Blog](https://anunknown.dev/articles/oh-the-apis-opencamps-2017)
 [Conference](https://opencamps.org)
 
