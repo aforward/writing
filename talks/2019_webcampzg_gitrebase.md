@@ -3,7 +3,7 @@
 
 ## Pitch
 
-Many developer interact with git a lot, like a lot a lot. Let's pull back the curtain and learn some practical rebase, cherry-pick, etc.
+Many developers interact with git a lot, like a lot a lot. Let's pull back the curtain and learn some practical rebase, cherry-pick, etc.
 
 Many software developer interact with git a lot, like a lot a lot. Yet most would probably struggle with some of the more advanced features that help make git even greater. In this talk we are going to look at the distributed part of git, responsible fetching from multiple sources, rebasing, and efficient cherry-picking. Let’s learn practical git with plenty of real-world examples to help bring your git-fu to the next level.
 
